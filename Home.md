@@ -6,3 +6,4 @@ Welcome to the qulacs wiki!
 - [[RFC:support aarch64+SVE]]
 - [[RFC:logger]]
 - [[issue/PR]]
+- [[etc]]
