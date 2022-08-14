@@ -31,4 +31,4 @@
 提案に関連する重要な不確定要素をここに列挙する。
 ただし、この質問は実装が受け入られても、解決するとは限りません。
 
-参考：https://github.com/m-ymzk/oneDNN/blob/rfcs/rfcs/template.md
+参考：https://github.com/oneapi-src/oneDNN/blob/rfcs/rfcs/template.md
