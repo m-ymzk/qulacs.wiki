@@ -1,0 +1,6 @@
+- m1-macでビルドエラー
+  - _USE_SIMD時のみx86intrinsicをinclude
+  - ビルドオプション　mfpmath　再考
+- ルートを取ってから2乗しているところ
+- RX等でのtheta符号が、他のツールでの定義と逆 https://tgithub.com/qulacs/qulacs/issues/291
+- dm/gpu/x86のmpi対応
