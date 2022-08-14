@@ -6,4 +6,4 @@
 - [[issue/PR]]
 - [[etc]]
 
-- [[RFC_template]]
+[[RFC_template]]
