@@ -1,3 +1,3 @@
 # scrips
-  - job.sh
-  - slurm
+  - [[job.sh]]
+  - [[slurm]]
