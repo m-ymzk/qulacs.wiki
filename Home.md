@@ -1,4 +1,3 @@
-
-- [[etc]]
-
-[[RFC_template]]
+# scrips
+  - job.sh
+  - slurm
